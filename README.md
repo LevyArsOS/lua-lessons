@@ -37,6 +37,8 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | Table Reuse | [English](lessons/TableReuse/Tutorial/en.md) · [Português](lessons/TableReuse/Tutorial/pt-br.md) | [Results](lessons/TableReuse/Benchmark.md) |
 | Object Pooling | [English](lessons/ObjectPooling/Tutorial/en.md) · [Português](lessons/ObjectPooling/Tutorial/pt-br.md) | [Results](lessons/ObjectPooling/Benchmark.md) |
 | String Concatenation | [English](lessons/StringConcat/Tutorial/en.md) · [Português](lessons/StringConcat/Tutorial/pt-br.md) | [Results](lessons/StringConcat/Benchmark.md) |
+| Closure Reuse | [English](lessons/ClosureReuse/Tutorial/en.md) · [Português](lessons/ClosureReuse/Tutorial/pt-br.md) | [Results](lessons/ClosureReuse/Benchmark.md) |
+| GC Tuning | [English](lessons/GcTuning/Tutorial/en.md) · [Português](lessons/GcTuning/Tutorial/pt-br.md) | [Results](lessons/GcTuning/Benchmark.md) |
 
 ### Data Layout & Cache Locality
 
@@ -50,6 +52,7 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 |---|---|---|
 | Locals vs Globals | [English](lessons/LocalsVsGlobals/Tutorial/en.md) · [Português](lessons/LocalsVsGlobals/Tutorial/pt-br.md) | [Results](lessons/LocalsVsGlobals/Benchmark.md) |
 | Metatable Overhead | [English](lessons/MetatableOverhead/Tutorial/en.md) · [Português](lessons/MetatableOverhead/Tutorial/pt-br.md) | [Results](lessons/MetatableOverhead/Benchmark.md) |
+| Integer vs Float | [English](lessons/IntegerVsFloat/Tutorial/en.md) · [Português](lessons/IntegerVsFloat/Tutorial/pt-br.md) | [Results](lessons/IntegerVsFloat/Benchmark.md) |
 
 ### Architecture & Serialization
 
