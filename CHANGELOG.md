@@ -2,6 +2,22 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
+## [0.3.0](https://github.com/LevyArsOS/lua-lessons/compare/v0.2.0...v0.3.0) - 2026-12-02
+
+### Added
+- **integer-vs-float:** add float-table and integer-bitmask modules [#13] (acd1487)
+- **gc-tuning:** add unthrottled and bounded GC simulation modules [#8] (405c49d)
+- **closure-reuse:** add naive and stateless callback modules [#7] (b444140)
+
+### Fixed
+- **gc-tuning:** guard collectgarbage("incremental") for LuaJIT [#46] (386ef71)
+
+### Documentation
+- **integer-vs-float:** add Portuguese tutorial and update index [#13] (d529332)
+- **gc-tuning:** add Portuguese tutorial and update index [#8] (cabf3fc)
+- **tutorials:** upgrade MetatableOverhead and StringConcat diagrams [#43] (703cae3)
+- **closure-reuse:** add Portuguese tutorial and update index [#7] (751f728)
+
 ## [0.2.0](https://github.com/LevyArsOS/lua-lessons/compare/v0.1.0...v0.2.0) - 2026-11-15
 
 ### Added
