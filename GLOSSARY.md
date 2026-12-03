@@ -23,4 +23,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Closure allocation (`CLOSURE`) | Heap-allocating a new `LClosure` header and `UpVal` cells each time `function(...) ... end` executes | Calling a pre-allocated stateless `local function` with explicit context arguments |
 | Incremental GC step | Running a bounded slice of Lua's tri-color mark-and-sweep collector (`collectgarbage("step", step_kb)`) at frame boundaries instead of letting the collector spike mid-frame | Full stop-the-world `collectgarbage("collect")` |
 | Bitmask | Packing multiple boolean entity flags as individual bits inside a single 64-bit integer queried via bitwise `&` / `|` | A per-entity hash table of boolean keys (`{ active = true, ... }`) |
+| Binary packing (`string.pack`) | Encoding fixed-width integers and IEEE-754 floats directly into compact binary strings with explicit endianness (`<I4ddI2I2`) and $O(1)$ cursor decoding (`string.unpack`) | Formatting ASCII text with `string.format` and parsing with `string.gmatch` |
 
