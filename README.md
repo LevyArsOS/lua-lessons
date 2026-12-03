@@ -56,7 +56,9 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 
 ### Architecture & Serialization
 
-Upcoming lessons on data-oriented system boundaries, binary serialization, and coroutine scheduling will be added here.
+| Lesson | Tutorial | Benchmark |
+|---|---|---|
+| String Pack Serialization | [English](lessons/StringPackSerialization/Tutorial/en.md) · [Português](lessons/StringPackSerialization/Tutorial/pt-br.md) | [Results](lessons/StringPackSerialization/Benchmark.md) |
 
 
 ## Getting started
