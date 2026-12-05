@@ -24,4 +24,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Incremental GC step | Running a bounded slice of Lua's tri-color mark-and-sweep collector (`collectgarbage("step", step_kb)`) at frame boundaries instead of letting the collector spike mid-frame | Full stop-the-world `collectgarbage("collect")` |
 | Bitmask | Packing multiple boolean entity flags as individual bits inside a single 64-bit integer queried via bitwise `&` / `|` | A per-entity hash table of boolean keys (`{ active = true, ... }`) |
 | Binary packing (`string.pack`) | Encoding fixed-width integers and IEEE-754 floats directly into compact binary strings with explicit endianness (`<I4ddI2I2`) and $O(1)$ cursor decoding (`string.unpack`) | Formatting ASCII text with `string.format` and parsing with `string.gmatch` |
+| Swap-and-pop | $O(1)$ removal from a dense `1..n` array by moving element `n` into the removed slot and updating its reverse `pos_of[id]` index | Shifting elements with `table.remove(t, i)` ($O(n)$) or leaving tombstones via `t[id] = nil` |
 
