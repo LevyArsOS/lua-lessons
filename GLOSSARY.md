@@ -25,4 +25,6 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Bitmask | Packing multiple boolean entity flags as individual bits inside a single 64-bit integer queried via bitwise `&` / `|` | A per-entity hash table of boolean keys (`{ active = true, ... }`) |
 | Binary packing (`string.pack`) | Encoding fixed-width integers and IEEE-754 floats directly into compact binary strings with explicit endianness (`<I4ddI2I2`) and $O(1)$ cursor decoding (`string.unpack`) | Formatting ASCII text with `string.format` and parsing with `string.gmatch` |
 | Swap-and-pop | $O(1)$ removal from a dense `1..n` array by moving element `n` into the removed slot and updating its reverse `pos_of[id]` index | Shifting elements with `table.remove(t, i)` ($O(n)$) or leaving tombstones via `t[id] = nil` |
+| Module cache (`package.loaded`) | Lua's global registry table mapping loaded module names to their returned module tables so `require()` skips re-executing files | A local upvalue alias of a module function |
+| Top-level local caching | Binding `local fn = module.fn` once at file scope so hot loops read a VM upvalue register instead of repeating `require()` and hash-table `GETFIELD` lookups | Calling `require(...).fn()` inside a loop |
 
