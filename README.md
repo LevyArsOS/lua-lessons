@@ -54,6 +54,7 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | Locals vs Globals | [English](lessons/LocalsVsGlobals/Tutorial/en.md) · [Português](lessons/LocalsVsGlobals/Tutorial/pt-br.md) | [Results](lessons/LocalsVsGlobals/Benchmark.md) |
 | Metatable Overhead | [English](lessons/MetatableOverhead/Tutorial/en.md) · [Português](lessons/MetatableOverhead/Tutorial/pt-br.md) | [Results](lessons/MetatableOverhead/Benchmark.md) |
 | Integer vs Float | [English](lessons/IntegerVsFloat/Tutorial/en.md) · [Português](lessons/IntegerVsFloat/Tutorial/pt-br.md) | [Results](lessons/IntegerVsFloat/Benchmark.md) |
+| Module Caching | [English](lessons/ModuleCaching/Tutorial/en.md) · [Português](lessons/ModuleCaching/Tutorial/pt-br.md) | [Results](lessons/ModuleCaching/Benchmark.md) |
 
 ### Architecture & Serialization
 
