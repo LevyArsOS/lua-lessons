@@ -2,6 +2,21 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com), versioning: [SemVer](https://semver.org).
 
+## [0.4.0](https://github.com/LevyArsOS/lua-lessons/compare/v0.3.0...v0.4.0) - 2026-12-19
+
+### Added
+- **spatial-hash:** add naive and optimized grid implementations [#16] (5cac05b)
+- **module-caching:** add naive, optimized, benchmark, and tests [#11] (dca2b7c)
+- **avoid-pairs:** add hash pairs and dense swap-and-pop modules [#10] (56fcfe4)
+- **string-pack-serialization:** add text and string.pack modules [#9] (d1f644c)
+
+### Documentation
+- **string-concat:** note LUAI_MAXSHORTLEN and scaling inflection points [#56] (ad88bb8)
+- **spatial-hash:** add Portuguese tutorial [#16] (a45e586)
+- **module-caching:** add Portuguese tutorial [#11] (568ce4b)
+- **avoid-pairs:** add Portuguese tutorial and update index [#10] (7c62d5f)
+- **string-pack-serialization:** add Portuguese tutorial and update index [#9] (8d2de3c)
+
 ## [0.3.0](https://github.com/LevyArsOS/lua-lessons/compare/v0.2.0...v0.3.0) - 2026-12-02
 
 ### Added
