@@ -113,6 +113,8 @@ Passar limites explícitos `(buf, "", 1, count)` permite reutilizar `buf` entre 
 
 - **Sobras no Final ao Reutilizar**: Chamar `table.concat(buf)` sem `1, count` inclui elementos antigos de um lote anterior maior se `buf` for reutilizado.
 - **Apenas Tipos Suportados**: `table.concat` só aceita strings e números; `nil`, booleanos ou tabelas dentro de `buf[1..count]` disparam erro.
+- **Limite de Interning de Strings Curtas (`LUAI_MAXSHORTLEN = 40`)**: No Lua 5.4, strings de até 40 bytes passam por interning; depois que o acumulador ultrapassa 40 bytes, cada `..` vira alocação e `memcpy` quadráticos ($O(n^2)$), mesmo com GC geracional ligado.
+- **Pontos de Inflexão Práticos**: Juntar ~50 linhas custa microssegundos, ~500 linhas já cria churn visível em loops quentes e ~5.000 linhas chegam a `344 ms` (travando um frame de 60 FPS).
 - **Quando NÃO Usar**: Não crie uma tabela só para juntar 2 a 4 strings em uma única expressão como `local msg = prefix .. name .. suffix`. Lua compila `..` encadeado em uma expressão para um único opcode `CONCAT`, que é mais rápido e aloca menos que uma tabela temporária.
 
 ---
