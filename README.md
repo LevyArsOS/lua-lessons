@@ -45,6 +45,8 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | Lesson | Tutorial | Benchmark |
 |---|---|---|
 | Array vs Hash (`AoS` & `SoA`) | [English](lessons/ArrayVsHash/Tutorial/en.md) · [Português](lessons/ArrayVsHash/Tutorial/pt-br.md) | [Results](lessons/ArrayVsHash/Benchmark.md) |
+| Avoid `pairs()` (Swap-and-Pop) | [English](lessons/AvoidPairs/Tutorial/en.md) · [Português](lessons/AvoidPairs/Tutorial/pt-br.md) | [Results](lessons/AvoidPairs/Benchmark.md) |
+| Spatial Hash | [English](lessons/SpatialHash/Tutorial/en.md) · [Português](lessons/SpatialHash/Tutorial/pt-br.md) | [Results](lessons/SpatialHash/Benchmark.md) |
 
 ### VM Dispatch & Lookup
 
@@ -53,10 +55,13 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | Locals vs Globals | [English](lessons/LocalsVsGlobals/Tutorial/en.md) · [Português](lessons/LocalsVsGlobals/Tutorial/pt-br.md) | [Results](lessons/LocalsVsGlobals/Benchmark.md) |
 | Metatable Overhead | [English](lessons/MetatableOverhead/Tutorial/en.md) · [Português](lessons/MetatableOverhead/Tutorial/pt-br.md) | [Results](lessons/MetatableOverhead/Benchmark.md) |
 | Integer vs Float | [English](lessons/IntegerVsFloat/Tutorial/en.md) · [Português](lessons/IntegerVsFloat/Tutorial/pt-br.md) | [Results](lessons/IntegerVsFloat/Benchmark.md) |
+| Module Caching | [English](lessons/ModuleCaching/Tutorial/en.md) · [Português](lessons/ModuleCaching/Tutorial/pt-br.md) | [Results](lessons/ModuleCaching/Benchmark.md) |
 
 ### Architecture & Serialization
 
-Upcoming lessons on data-oriented system boundaries, binary serialization, and coroutine scheduling will be added here.
+| Lesson | Tutorial | Benchmark |
+|---|---|---|
+| String Pack Serialization | [English](lessons/StringPackSerialization/Tutorial/en.md) · [Português](lessons/StringPackSerialization/Tutorial/pt-br.md) | [Results](lessons/StringPackSerialization/Benchmark.md) |
 
 
 ## Getting started
