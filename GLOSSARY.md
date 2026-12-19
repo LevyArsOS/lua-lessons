@@ -27,4 +27,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Swap-and-pop | $O(1)$ removal from a dense `1..n` array by moving element `n` into the removed slot and updating its reverse `pos_of[id]` index | Shifting elements with `table.remove(t, i)` ($O(n)$) or leaving tombstones via `t[id] = nil` |
 | Module cache (`package.loaded`) | Lua's global registry table mapping loaded module names to their returned module tables so `require()` skips re-executing files | A local upvalue alias of a module function |
 | Top-level local caching | Binding `local fn = module.fn` once at file scope so hot loops read a VM upvalue register instead of repeating `require()` and hash-table `GETFIELD` lookups | Calling `require(...).fn()` inside a loop |
+| Uniform spatial hash | Pre-allocated 2D cell array indexed by integer keys (`cy * cols + cx + 1`) with pooled bucket tables and active-cell count resets for $O(n)$ broadphase collision detection | Building string keys (`cx .. "," .. cy`) and allocating fresh `{}` buckets per frame |
 
