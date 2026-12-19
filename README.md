@@ -46,6 +46,7 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 |---|---|---|
 | Array vs Hash (`AoS` & `SoA`) | [English](lessons/ArrayVsHash/Tutorial/en.md) · [Português](lessons/ArrayVsHash/Tutorial/pt-br.md) | [Results](lessons/ArrayVsHash/Benchmark.md) |
 | Avoid `pairs()` (Swap-and-Pop) | [English](lessons/AvoidPairs/Tutorial/en.md) · [Português](lessons/AvoidPairs/Tutorial/pt-br.md) | [Results](lessons/AvoidPairs/Benchmark.md) |
+| Spatial Hash | [English](lessons/SpatialHash/Tutorial/en.md) · [Português](lessons/SpatialHash/Tutorial/pt-br.md) | [Results](lessons/SpatialHash/Benchmark.md) |
 
 ### VM Dispatch & Lookup
 
