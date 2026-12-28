@@ -1,3 +1,4 @@
+local bench = require("lessons.common.bench")
 local naive = require("lessons.SpatialHash.naive")
 local optimized = require("lessons.SpatialHash.optimized")
 
@@ -25,19 +26,12 @@ local oc1, osum1 = optimized.step(grid, xs, ys, rs, COUNT)
 assert(oc1 == nc, "Expected collision count parity on 5000 bodies")
 assert(osum1 == nsum, "Expected checksum parity on 5000 bodies")
 
--- Warm up JIT traces / buckets before steady-state zero allocation check
-for _ = 1, 10 do
-    optimized.step(grid, xs, ys, rs, COUNT)
-end
-
-collectgarbage("collect")
-collectgarbage("stop")
-local before = collectgarbage("count")
-local oc2, osum2 = optimized.step(grid, xs, ys, rs, COUNT)
-local after = collectgarbage("count")
-collectgarbage("restart")
+-- Steady-state zero allocation check via shared helper
+local oc2, osum2
+bench.assert_zero_alloc(function()
+    oc2, osum2 = optimized.step(grid, xs, ys, rs, COUNT)
+end, 10, 1.0)
 assert(oc2 == nc and osum2 == nsum)
-assert(after - before < 1.0, string.format("Expected ~0 KB steady-state GC delta, got %.2f KB", after - before))
 
 -- Cross-cell and out-of-bounds clamping
 local ex_x = { 19.5, 21.0, -5.0, -4.0, 150.0 }

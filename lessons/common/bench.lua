@@ -128,4 +128,31 @@ function M.run(name, fn, opts)
     return stats
 end
 
+--- Assert that `fn` allocates less than `max_kb` (default 1.0 KB) after `warmup_iters` (default 10) calls.
+--- @param fn function
+--- @param warmup_iters integer|nil
+--- @param max_kb number|nil
+--- @return number delta_kb
+function M.assert_zero_alloc(fn, warmup_iters, max_kb)
+    local warm = warmup_iters or 10
+    local limit = max_kb or 1.0
+    for _ = 1, warm do
+        fn()
+    end
+    collectgarbage("collect")
+    collectgarbage("stop")
+    local before = collectgarbage("count")
+    local ok, err = pcall(fn)
+    local after = collectgarbage("count")
+    collectgarbage("restart")
+    if not ok then
+        error(err, 0)
+    end
+    local delta = after - before
+    if delta >= limit then
+        error(string.format("Expected < %.2f KB steady-state GC delta, got %.2f KB", limit, delta), 2)
+    end
+    return delta
+end
+
 return M
