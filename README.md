@@ -63,6 +63,7 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | Lesson | Tutorial | Benchmark |
 |---|---|---|
 | String Pack Serialization | [English](lessons/StringPackSerialization/Tutorial/en.md) · [Português](lessons/StringPackSerialization/Tutorial/pt-br.md) | [Results](lessons/StringPackSerialization/Benchmark.md) |
+| Hot-Reload Design | [English](lessons/HotReloadDesign/Tutorial/en.md) · [Português](lessons/HotReloadDesign/Tutorial/pt-br.md) | [Results](lessons/HotReloadDesign/Benchmark.md) |
 
 
 ## Getting started
