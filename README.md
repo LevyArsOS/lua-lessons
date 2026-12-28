@@ -56,6 +56,7 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | Metatable Overhead | [English](lessons/MetatableOverhead/Tutorial/en.md) · [Português](lessons/MetatableOverhead/Tutorial/pt-br.md) | [Results](lessons/MetatableOverhead/Benchmark.md) |
 | Integer vs Float | [English](lessons/IntegerVsFloat/Tutorial/en.md) · [Português](lessons/IntegerVsFloat/Tutorial/pt-br.md) | [Results](lessons/IntegerVsFloat/Benchmark.md) |
 | Module Caching | [English](lessons/ModuleCaching/Tutorial/en.md) · [Português](lessons/ModuleCaching/Tutorial/pt-br.md) | [Results](lessons/ModuleCaching/Benchmark.md) |
+| Coroutines vs State Machine | [English](lessons/CoroutinesVsStateMachine/Tutorial/en.md) · [Português](lessons/CoroutinesVsStateMachine/Tutorial/pt-br.md) | [Results](lessons/CoroutinesVsStateMachine/Benchmark.md) |
 
 ### Architecture & Serialization
 
