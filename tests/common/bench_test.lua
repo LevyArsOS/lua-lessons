@@ -122,4 +122,19 @@ assert(row_zero_median:find("vs baseline", 1, true) == nil)
 local run_stats = bench.run("RunCheck", function() return 7 end, { warmup = 0, samples = 1 })
 assert(run_stats.result == 7)
 
+-- 8. assert_zero_alloc helper: passes on steady-state no-alloc, fails on allocations, restarts GC
+local zero_delta = bench.assert_zero_alloc(function() return 1 + 2 end, 5, 1.0)
+assert(zero_delta < 1.0)
+
+local alloc_ok, alloc_err = pcall(function()
+    local sink = {}
+    bench.assert_zero_alloc(function()
+        for i = 1, 500 do sink[i] = { i } end
+    end, 0, 1.0)
+end)
+assert(not alloc_ok and alloc_err:find("steady-state GC delta", 1, true) ~= nil)
+if _VERSION == "Lua 5.4" and not jit then
+    assert(collectgarbage("isrunning"), "GC must be restarted after assert_zero_alloc failure")
+end
+
 print("All common/bench tests passed successfully.")
