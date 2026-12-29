@@ -30,4 +30,5 @@ exactly; a concept that needs a sentence to explain gets an entry here instead.
 | Uniform spatial hash | Pre-allocated 2D cell array indexed by integer keys (`cy * cols + cx + 1`) with pooled bucket tables and active-cell count resets for $O(n)$ broadphase collision detection | Building string keys (`cx .. "," .. cy`) and allocating fresh `{}` buckets per frame |
 | Flat FSM | Storing entity state IDs and timers in contiguous integer-indexed arrays stepped by a single loop with zero `coroutine.create` thread allocations | Allocating one `lua_State` coroutine thread per entity |
 | Hot-reload state separation | Storing persistent simulation data in a plain state table (`world.state`) separate from stateless system tables swapped in $O(1)$ without reallocating entities | Instance-bound closures or module-local mutable tables cleared on `package.loaded[m] = nil` |
+| Weak-key table | A table with metatable `{ __mode = "k" }` whose keys do not keep referenced objects alive across garbage collection cycles | A strong-reference cache `{}` or integer-keyed registry |
 
