@@ -39,6 +39,7 @@ Start with **Memory & Garbage Collection** to eliminate frame-time allocations, 
 | String Concatenation | [English](lessons/StringConcat/Tutorial/en.md) · [Português](lessons/StringConcat/Tutorial/pt-br.md) | [Results](lessons/StringConcat/Benchmark.md) |
 | Closure Reuse | [English](lessons/ClosureReuse/Tutorial/en.md) · [Português](lessons/ClosureReuse/Tutorial/pt-br.md) | [Results](lessons/ClosureReuse/Benchmark.md) |
 | GC Tuning | [English](lessons/GcTuning/Tutorial/en.md) · [Português](lessons/GcTuning/Tutorial/pt-br.md) | [Results](lessons/GcTuning/Benchmark.md) |
+| Weak Tables | [English](lessons/WeakTables/Tutorial/en.md) · [Português](lessons/WeakTables/Tutorial/pt-br.md) | [Results](lessons/WeakTables/Benchmark.md) |
 
 ### Data Layout & Cache Locality
 
